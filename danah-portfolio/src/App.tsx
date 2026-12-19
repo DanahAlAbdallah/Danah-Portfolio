@@ -682,11 +682,12 @@ function App() {
                 EUPHORIA<span>®</span>
               </h2>
               <p className="project-subtitle">
-                A mental-health platform designed to bring clients and
-                therapists closer.
+                A full-stack mental-health platform that connects therapists and
+                clients, with separate experiences for admins, therapists, and
+                clients.
               </p>
               <div className="project-meta">
-                <span>FULL-STACK APPLICATION</span>
+                <span>SOLO PROJECT · 2026 — PRESENT</span>
                 <span>REACT / NODE.JS / POSTGRESQL</span>
               </div>
               <div className="project-scroll-hint">
@@ -694,100 +695,114 @@ function App() {
                 <ArrowDown size={15} />
               </div>
             </div>
-           <article className="project-panel project-panel-feature">
-  <div className="panel-number">01 / THE IDEA</div>
 
-  <div className="euphoria-window">
-    
-    <img
-      src="/images/EUPHORIA-home.png"
-      alt="Screenshot of the EUPHORIA home page"
-      className="euphoria-screenshot"
-    />
-  </div>
+            <article className="project-panel project-panel-feature">
+              <div className="panel-number">01 / THE IDEA</div>
 
-  <h3>A calmer way to connect.</h3>
-  <p>
-    EUPHORIA brings mental-health resources and therapist discovery
-    into one approachable platform.
-  </p>
-</article>
+              <div className="euphoria-window">
+                <img
+                  src="/images/EUPHORIA-home.png"
+                  alt="Screenshot of the EUPHORIA home page"
+                  className="euphoria-screenshot"
+                />
+              </div>
+
+              <h3>A calmer way to connect.</h3>
+              <p>
+                EUPHORIA brings mental-health articles and therapist discovery
+                into one approachable platform, with separate roles for admins,
+                therapists, and clients.
+              </p>
+            </article>
+
             <article className="project-panel">
-  <div className="panel-number">02 / THE EXPERIENCE</div>
+              <div className="panel-number">02 / THE EXPERIENCE</div>
 
-  <div className="feature-illustration">
-    <div className="feature-tile">
-      <img
-        src="/images/EUPHORIA-articles.png"
-        alt="EUPHORIA articles and therapist discovery screen"
-        className="tile-image"
-      />
-      <span>01</span>
-      <b>Discover</b>
-      <small>Browse helpful articles and therapist profiles.</small>
-    </div>
+              <div className="feature-illustration">
+                <div className="feature-tile">
+                  <img
+                    src="/images/EUPHORIA-articles.png"
+                    alt="EUPHORIA articles and therapist discovery screen"
+                    className="tile-image"
+                  />
+                  <span>01</span>
+                  <b>Discover</b>
+                  <small>
+                    Read mental-health articles written by therapists.
+                  </small>
+                </div>
 
-    <div className="feature-tile tile-offset">
-      <img
-        src="/images/EUPHORIA-therapist.png"
-        alt="EUPHORIA therapist availability and booking screen"
-        className="tile-image"
-      />
-      <span>02</span>
-      <b>Connect</b>
-      <small>Explore availability and request a session.</small>
-    </div>
+                <div className="feature-tile tile-offset">
+                  <img
+                    src="/images/EUPHORIA-therapist.png"
+                    alt="EUPHORIA therapist availability and booking screen"
+                    className="tile-image"
+                  />
+                  <span>02</span>
+                  <b>Connect</b>
+                  <small>
+                    Book therapy sessions based on therapist availability.
+                  </small>
+                </div>
 
-    <div className="feature-tile">
-      <img
-        src="/images/EUPHORIA-sessions.png"
-        alt="EUPHORIA sessions and profile dashboard"
-        className="tile-image"
-      />
-      <span>03</span>
-      <b>Manage</b>
-      <small>Keep track of your sessions and profile.</small>
-    </div>
-  </div>
+                <div className="feature-tile">
+                  <img
+                    src="/images/EUPHORIA-sessions.png"
+                    alt="EUPHORIA sessions and profile dashboard"
+                    className="tile-image"
+                  />
+                  <span>03</span>
+                  <b>Manage</b>
+                  <small>
+                    Keep track of your sessions and edit your profile.
+                  </small>
+                </div>
+              </div>
 
-  <h3>Designed around real journeys.</h3>
-  <p>
-    Clients can explore articles and request appointments, while
-    therapists manage availability and respond to session requests.
-  </p>
+              <h3>Designed around real journeys.</h3>
+              <p>
+                Clients can read articles, book therapy sessions, and edit their
+                profile. Therapists get a dashboard with an overview page,
+                availability and session management, article creation and
+                management, and profile editing.
+              </p>
 
-  <a
-    href="https://mental-community.netlify.app/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="live-link"
-  >
-    Visit the live app ↗
-  </a>
-</article>
+              <a
+                href="https://mental-community.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="live-link"
+              >
+                Visit the live app ↗
+              </a>
+            </article>
+
             <article className="project-panel project-panel-stack">
               <div className="panel-number">03 / UNDER THE HOOD</div>
               <div className="stack-visual">
                 <div>
                   <span>01</span>
-                  <b>React + TypeScript</b>
-                  <small>Frontend experience</small>
+                  <b>React.js + Tailwind CSS</b>
+                  <small>Responsive frontend experience</small>
                 </div>
                 <div>
                   <span>02</span>
-                  <b>Node.js + Express</b>
-                  <small>API and application logic</small>
+                  <b>Node.js + Express.js</b>
+                  <small>API, JWT and bcrypt authentication</small>
                 </div>
                 <div>
                   <span>03</span>
                   <b>PostgreSQL + Prisma</b>
-                  <small>Data and persistence</small>
+                  <small>
+                    Schema for users, sessions, availability, and articles
+                  </small>
                 </div>
               </div>
               <h3>Full-stack, end to end.</h3>
               <p>
-                Built with role-based experiences, authentication flows, article
-                management, therapist availability, and session booking.
+                Secure sign up and login with JWT and bcrypt, plus email
+                verification for new accounts. Includes role-based experiences,
+                article management, therapist availability, and session booking.
               </p>
               <div className="project-links">
                 <a

@@ -51,7 +51,7 @@ export const experience = [
     company: "Libanux Software Solutions",
     place: "Beirut, Lebanon",
     description:
-      "Worked on a travel-agency management dashboard, building Angular interfaces and supporting role-based workflows for employees and administrators.",
+      "Built responsive Angular, TypeScript, and Bootstrap interfaces and reusable components shared across screens. Developed the Daher Travel Agency dashboard for employees, admins, and super admins, with role-based access, internal messaging, and notifications, backed by MongoDB. Redesigned the hiSpeed home page by restructuring existing code to look better and be easier to maintain. Set up Firebase Cloud Messaging for real-time push notifications and automated emails.",
   },
 ];
 
